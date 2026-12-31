@@ -1,7 +1,7 @@
 {
  "modalidade": "lotomania",
- "atualizado_em": "2026-12-29",
- "base_ate_concurso": 3016,
+ "atualizado_em": "2026-12-31",
+ "base_ate_concurso": 3017,
  "concursos": [
   {
    "concurso": 1,
@@ -81426,6 +81426,33 @@
     "97"
    ],
    "premiacao": "20 acertos: sem ganhadores | 19 acertos: 8 ganhador(es) × R$ 46.565,25 | 18 acertos: 770 ganhador(es) × R$ 431,95 | 17 acertos: 1021 ganhador(es) × R$ 228,03 | 16 acertos: 5366 ganhador(es) × R$ 43,38 | 15 acertos: 22355 ganhador(es) × R$ 10,41 | 0 acertos: sem ganhadores"
+  },
+  {
+   "concurso": 3017,
+   "data": "2026-12-30",
+   "dezenas": [
+    "04",
+    "06",
+    "09",
+    "16",
+    "19",
+    "23",
+    "24",
+    "29",
+    "31",
+    "36",
+    "41",
+    "42",
+    "43",
+    "54",
+    "62",
+    "63",
+    "70",
+    "92",
+    "97",
+    "99"
+   ],
+   "premiacao": "20 acertos: 1 ganhador(es) × R$ 9.040.345,74 | 19 acertos: 13 ganhador(es) × R$ 26.706,31 | 18 acertos: 160 ganhador(es) × R$ 1.937,39 | 17 acertos: 1327 ganhador(es) × R$ 163,51 | 16 acertos: 7276 ganhador(es) × R$ 29,82 | 15 acertos: 24733 ganhador(es) × R$ 8,77 | 0 acertos: sem ganhadores"
   }
  ]
 }
