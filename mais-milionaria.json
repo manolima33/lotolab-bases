@@ -1,7 +1,7 @@
 {
  "modalidade": "mais_milionaria",
- "atualizado_em": "2026-12-30",
- "base_ate_concurso": 419,
+ "atualizado_em": "2026-12-31",
+ "base_ate_concurso": 420,
  "concursos": [
   {
    "concurso": 1,
@@ -7125,6 +7125,23 @@
     "06"
    ],
    "premiacao": "Faixa 1: sem ganhadores | Faixa 2: sem ganhadores | Faixa 3: 2 ganhador(es) × R$ 158.835,75 | Faixa 4: 23 ganhador(es) × R$ 6.138,58 | Faixa 5: 74 ganhador(es) × R$ 2.044,21 | Faixa 6: 1099 ganhador(es) × R$ 137,64 | Faixa 7: 1401 ganhador(es) × R$ 50,00 | Faixa 8: 11176 ganhador(es) × R$ 24,00 | Faixa 9: 11326 ganhador(es) × R$ 12,00 | Faixa 10: 90709 ganhador(es) × R$ 6,00"
+  },
+  {
+   "concurso": 420,
+   "data": "2026-12-30",
+   "dezenas": [
+    "15",
+    "19",
+    "22",
+    "24",
+    "29",
+    "30"
+   ],
+   "trevos": [
+    "01",
+    "05"
+   ],
+   "premiacao": "Faixa 1: sem ganhadores | Faixa 2: sem ganhadores | Faixa 3: 1 ganhador(es) × R$ 410.094,26 | Faixa 4: 29 ganhador(es) × R$ 6.284,97 | Faixa 5: 97 ganhador(es) × R$ 2.013,22 | Faixa 6: 1497 ganhador(es) × R$ 130,44 | Faixa 7: 2043 ganhador(es) × R$ 50,00 | Faixa 8: 16216 ganhador(es) × R$ 24,00 | Faixa 9: 15952 ganhador(es) × R$ 12,00 | Faixa 10: 133015 ganhador(es) × R$ 6,00"
   }
  ]
 }

@@ -15,15 +15,15 @@
   },
   {
    "arquivo": "lotofacil.json",
-   "atualizado_em": "2026-12-30",
+   "atualizado_em": "2026-12-31",
    "modalidade": "lotofacil",
-   "ultimo_concurso": 3866
+   "ultimo_concurso": 3867
   },
   {
    "arquivo": "mais-milionaria.json",
-   "atualizado_em": "2026-12-30",
+   "atualizado_em": "2026-12-31",
    "modalidade": "mais_milionaria",
-   "ultimo_concurso": 419
+   "ultimo_concurso": 420
   }
  ]
 }
