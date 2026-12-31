@@ -1,0 +1,29 @@
+{
+ "atualizado_em": "2026-12-31",
+ "bases": [
+  {
+   "arquivo": "mega-sena.json",
+   "atualizado_em": "2026-12-17",
+   "modalidade": "mega_sena",
+   "ultimo_concurso": 3099
+  },
+  {
+   "arquivo": "lotomania.json",
+   "atualizado_em": "2026-12-29",
+   "modalidade": "lotomania",
+   "ultimo_concurso": 3016
+  },
+  {
+   "arquivo": "lotofacil.json",
+   "atualizado_em": "2026-12-30",
+   "modalidade": "lotofacil",
+   "ultimo_concurso": 3866
+  },
+  {
+   "arquivo": "mais-milionaria.json",
+   "atualizado_em": "2026-12-30",
+   "modalidade": "mais_milionaria",
+   "ultimo_concurso": 419
+  }
+ ]
+}
