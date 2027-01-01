@@ -1,7 +1,7 @@
 {
  "modalidade": "mega_sena",
- "atualizado_em": "2026-12-17",
- "base_ate_concurso": 3099,
+ "atualizado_em": "2027-01-01",
+ "base_ate_concurso": 3100,
  "concursos": [
   {
    "concurso": 1,
@@ -40271,6 +40271,19 @@
     "57"
    ],
    "premiacao": "6 acertos: 1 ganhador(es) × R$ 15.317.036,35 | 5 acertos: 18 ganhador(es) × R$ 58.231,21 | 4 acertos: 1883 ganhador(es) × R$ 795,20"
+  },
+  {
+   "concurso": 3100,
+   "data": "2027-01-01",
+   "dezenas": [
+    "05",
+    "15",
+    "35",
+    "49",
+    "54",
+    "59"
+   ],
+   "premiacao": "6 acertos: 7 ganhador(es) × R$ 129.299.651,00 | 5 acertos: 1927 ganhador(es) × R$ 20.358,90 | 4 acertos: 137101 ganhador(es) × R$ 408,78"
   }
  ]
 }
