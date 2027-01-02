@@ -6,28 +6,52 @@
    "atualizado_em": "2027-01-02",
    "modalidade": "mega_sena",
    "ultimo_concurso": 3100,
-   "revisao": "679bd0877d39bd77"
+   "revisao": "679bd0877d39bd77",
+   "proximo_concurso": {
+    "concurso": 3101,
+    "data": "2027-01-05",
+    "hora": "21:00",
+    "estimativa_centavos": 350000000
+   }
   },
   {
    "arquivo": "lotomania.json",
    "atualizado_em": "2026-12-31",
    "modalidade": "lotomania",
    "ultimo_concurso": 3017,
-   "revisao": "a55b005372ba86b6"
+   "revisao": "a55b005372ba86b6",
+   "proximo_concurso": {
+    "concurso": 3018,
+    "data": "2027-01-04",
+    "hora": "21:00",
+    "estimativa_centavos": 70000000
+   }
   },
   {
    "arquivo": "lotofacil.json",
    "atualizado_em": "2026-12-31",
    "modalidade": "lotofacil",
    "ultimo_concurso": 3867,
-   "revisao": "eb6e5178580fccc9"
+   "revisao": "eb6e5178580fccc9",
+   "proximo_concurso": {
+    "concurso": 3868,
+    "data": "2027-01-04",
+    "hora": "21:00",
+    "estimativa_centavos": 200000000
+   }
   },
   {
    "arquivo": "mais-milionaria.json",
    "atualizado_em": "2026-12-31",
    "modalidade": "mais_milionaria",
    "ultimo_concurso": 420,
-   "revisao": "f8a3932bf489c49e"
+   "revisao": "f8a3932bf489c49e",
+   "proximo_concurso": {
+    "concurso": 421,
+    "data": "2027-01-06",
+    "hora": "21:00",
+    "estimativa_centavos": 13300000000
+   }
   }
  ]
 }
