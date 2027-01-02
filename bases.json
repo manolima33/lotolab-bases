@@ -1,12 +1,12 @@
 {
- "atualizado_em": "2027-01-01",
+ "atualizado_em": "2027-01-02",
  "bases": [
   {
    "arquivo": "mega-sena.json",
-   "atualizado_em": "2027-01-01",
+   "atualizado_em": "2027-01-02",
    "modalidade": "mega_sena",
    "ultimo_concurso": 3100,
-   "revisao": "db52f51fcbb1b400"
+   "revisao": "679bd0877d39bd77"
   },
   {
    "arquivo": "lotomania.json",
